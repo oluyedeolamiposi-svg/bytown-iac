@@ -1,0 +1,4 @@
+Q1: Terraform detected that the container was missing and planned to recreate it because the actual infrastructure matched its state. Infrastructure should be changed through code to maintain consistency and prevent configuration error
+Q2: The file should not be commited because it can contain sensitive information and represents the current infrastructure state
+Q3: Terraform creates and manages infrastructure and Ansible configures existing systems by installing software, managing files and applying settings
+Q4: The cloud provider secures the physical servers and I secure the cloud VM
